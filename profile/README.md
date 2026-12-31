@@ -2,6 +2,8 @@ Fish Audio has three different pricing systems: web-app subscriptions, a pay-as-
 
 If you mainly want to paste a script into a browser and download audio, start with **Plus at $15 monthly or $132 billed yearly**. It includes up to 200 minutes a month and commercial use. If you are generating at scale through code, check the API first: `s3-pro` costs **$15 per million UTF-8 bytes**, and Fish Audio estimates one hour of English speech at roughly **$0.77–$0.87**.
 
+<img width="3723" height="1739" alt="image" src="https://github.com/user-attachments/assets/dfcaaa0c-b6d4-4ac9-836c-3721124636bf" />
+
 I may earn a commission if you buy through a link here, at no extra cost to you. I have tried to keep the numbers verifiable and the recommendations practical rather than steering everyone toward the largest plan.
 
 Prices and published terms were checked on **December 28, 2026**. Temporary checkout promotions and renewal prices can differ, so use the final amount charged at checkout for your budget.
